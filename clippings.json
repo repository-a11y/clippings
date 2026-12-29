@@ -141,9 +141,8 @@
   },
   {
     "id": "2026-10-26-actress-rachel-sennott-on-making-bottoms",
-    "type": "text",
+    "type": "image",
     "date": "2026-10-26",
-    "text": "\"We all wanted the best for the movie,\" Sennott says, \"so there were moments where it was difficult as friends. You can't every day be like, 'Queen, I love you.'\"",
     "caption": "Actress Rachel Sennott on making Bottoms with Ayo Edebiri and Emma Seligman, in an interview with Rachel Handler, Vulture, August 25, 2023.",
     "source": "https://www.vulture.com/article/bottoms-emma-seligman-rachel-sennott-ayo-edebiri.html",
     "tags": [
@@ -153,7 +152,11 @@
       "emma seligman",
       "vulture"
     ],
-    "by": "Rachel Sennott"
+    "by": "Rachel Sennott",
+    "alt": "We all wanted the best for the movie,\" Sennott says, \"so there were moments where it was difficult as friends. You can't every day be like, 'Queen, I love you.'",
+    "src": "media/2026-10-26-actress-rachel-sennott-on-making-bottoms.png",
+    "width": 1114,
+    "height": 182
   },
   {
     "id": "2026-10-26-unattributed-remarks-on-disney-and-marve",
@@ -172,9 +175,8 @@
   },
   {
     "id": "2026-10-26-michaela-coel-accepting-the-emmy-for-wri",
-    "type": "text",
+    "type": "image",
     "date": "2026-10-26",
-    "text": "\"Visibility these days seems to somehow equate to success. Do not be afraid to disappear, from it, from us, for a while and see what comes to you in the silence.\"",
     "caption": "Michaela Coel accepting the Emmy for writing I May Destroy You, September 19, 2021.",
     "source": "https://www.youtube.com/watch?v=7FI6kwRFRtU",
     "tags": [
@@ -183,13 +185,16 @@
       "emmys",
       "speech"
     ],
-    "by": "Michaela Coel"
+    "by": "Michaela Coel",
+    "alt": "Visibility these days seems to somehow equate to success. Do not be afraid to disappear, from it, from us, for a while and see what comes to you in the silence.",
+    "src": "media/2026-10-26-michaela-coel-accepting-the-emmy-for-wri.jpg",
+    "width": 886,
+    "height": 886
   },
   {
     "id": "2026-10-26-filmmaker-claire-denis-responding-to-rum",
-    "type": "text",
+    "type": "image",
     "date": "2026-10-26",
-    "text": "\"I think the best way to retire is to die.\"",
     "caption": "Filmmaker Claire Denis responding to rumors of her retirement after Both Sides of the Blade and Stars at Noon, at a Qumra masterclass in Doha, March 2024.",
     "source": "https://thefilmstage.com/claire-denis-confirms-new-film-the-fence-hints-at-second-project/",
     "tags": [
@@ -197,13 +202,16 @@
       "retirement",
       "interview"
     ],
-    "by": "Claire Denis"
+    "by": "Claire Denis",
+    "alt": "I think the best way to retire is to die.",
+    "src": "media/2026-10-26-filmmaker-claire-denis-responding-to-rum.jpg",
+    "width": 1284,
+    "height": 1057
   },
   {
     "id": "2026-10-26-filmmaker-david-cronenberg-discussing-th",
-    "type": "text",
+    "type": "image",
     "date": "2026-10-26",
-    "text": "\"I'm often watching movies in order to see dead people. I want to see them again, I want to hear them. And so cinema is in a way a kind of shrouded post-death machine, you know. In a way cinema is a cemetery.\"",
     "caption": "Filmmaker David Cronenberg discussing The Shrouds in an interview with Serge Grünberg, Variety, May 13, 2024.",
     "source": "https://thefilmstage.com/david-cronenberg-faces-death-in-first-teaser-for-the-shrouds/",
     "tags": [
@@ -212,7 +220,11 @@
       "cinema",
       "interview"
     ],
-    "by": "David Cronenberg"
+    "by": "David Cronenberg",
+    "alt": "I'm often watching movies in order to see dead people. I want to see them again, I want to hear them. And so cinema is in a way a kind of shrouded post-death machine, you know. In a way cinema is a cemetery.",
+    "src": "media/2026-10-26-filmmaker-david-cronenberg-discussing-th.jpg",
+    "width": 1007,
+    "height": 1401
   },
   {
     "id": "2026-10-26-peter-griffin-in-family-guy-chris-has-go",
@@ -232,9 +244,8 @@
   },
   {
     "id": "2026-10-26-frank-ocean-u-n-i-t-y-from-the-visual-al",
-    "type": "text",
+    "type": "image",
     "date": "2026-10-26",
-    "text": "\"I never let a random motherfucker shoot the B-roll\"",
     "caption": "Frank Ocean, \"U-N-I-T-Y,\" from the visual album Endless, August 19, 2016.",
     "source": "https://www.theringer.com/2016/08/19/music/frank-ocean-endless-visual-album-7cc2b400c5d1",
     "tags": [
@@ -243,7 +254,11 @@
       "endless",
       "lyrics"
     ],
-    "by": "Frank Ocean"
+    "by": "Frank Ocean",
+    "alt": "I never let a random motherfucker shoot the B-roll",
+    "src": "media/2026-10-26-frank-ocean-u-n-i-t-y-from-the-visual-al.jpg",
+    "width": 1269,
+    "height": 294
   },
   {
     "id": "2026-10-26-tweet-by-realdonaldtrump-october-16-2012",
@@ -262,9 +277,8 @@
   },
   {
     "id": "2026-10-26-terrence-malick-giving-ben-affleck-feedb",
-    "type": "text",
+    "type": "image",
     "date": "2026-10-26",
-    "text": "\"Ben, I'm going to talk to you, surgeon to surgeon, and there's a body on the table.\"",
     "caption": "Terrence Malick giving Ben Affleck feedback on a rough cut of one of Affleck's films, as recounted by Matt Damon in Deadline, November 8, 2024.",
     "source": "https://deadline.com/2024/11/ben-affleck-matt-damon-artists-equity-hollywoods-most-disruptive-company-1236171324/",
     "tags": [
@@ -276,13 +290,16 @@
       "deadline",
       "featured"
     ],
-    "by": "Terrence Malick"
+    "by": "Terrence Malick",
+    "alt": "Ben, I'm going to talk to you, surgeon to surgeon, and there's a body on the table.",
+    "src": "media/2026-10-26-terrence-malick-giving-ben-affleck-feedb.jpg",
+    "width": 1336,
+    "height": 370
   },
   {
     "id": "2026-10-26-martin-scorsese-discussing-faith-and-fil",
-    "type": "text",
+    "type": "image",
     "date": "2026-10-26",
-    "text": "\"For me, it's not that cinema is a god. It's the expression of God. Creativity is the expression of God.\"",
     "caption": "Martin Scorsese discussing faith and filmmaking in an interview with the AP's Jake Coyle ahead of The Saints, November 14, 2024.",
     "source": "https://apnews.com/article/martin-scorsese-saints-fox-df1b10e984c32c96a8eb0d0515b1d7c1",
     "tags": [
@@ -292,7 +309,11 @@
       "creativity",
       "associated press"
     ],
-    "by": "Martin Scorsese"
+    "by": "Martin Scorsese",
+    "alt": "For me, it's not that cinema is a god. It's the expression of God. Creativity is the expression of God.",
+    "src": "media/2026-10-26-martin-scorsese-discussing-faith-and-fil.jpg",
+    "width": 740,
+    "height": 598
   },
   {
     "id": "2026-10-26-a-online-meme-parodying-the-you-wouldn-t",
@@ -369,16 +390,19 @@
   },
   {
     "id": "2026-11-13-tom-cruise-in-a-playboy-interview-about-",
-    "type": "text",
+    "type": "image",
     "date": "2026-11-13",
-    "text": "PLAYBOY: And do you think you would have made the transition he eventually made?\n\nCRUISE: I would hope I would have. You don't know until you have to face something like that.\n\nPLAYBOY: You obviously feel passionate about this movie.\n\nCRUISE: I could feel this script in my balls.",
     "caption": "Tom Cruise in a Playboy interview about Born on the Fourth of July, January 1990.",
     "source": "https://www.playboy.com/magazine/articles/1990/01/playboy-interview-tom-cruise/",
     "tags": [
       "interview",
       "playboy"
     ],
-    "by": "Tom Cruise"
+    "by": "Tom Cruise",
+    "alt": "PLAYBOY: And do you think you would have made the transition he eventually made?\n\nCRUISE: I would hope I would have. You don't know until you have to face something like that.\n\nPLAYBOY: You obviously feel passionate about this movie.\n\nCRUISE: I could feel this script in my balls.",
+    "src": "media/2026-11-13-tom-cruise-in-a-playboy-interview-about-.jpg",
+    "width": 1075,
+    "height": 577
   },
   {
     "id": "2026-11-13-director-david-ayer-responding-to-a-fan-",
