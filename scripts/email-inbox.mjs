@@ -71,7 +71,24 @@ try {
     if (meta.tags) extra.tags = meta.tags.split(",").map((t) => t.trim()).filter(Boolean);
 
     const images = (mail.attachments || []).filter((a) => extFor[a.contentType]);
-    if (images.length) {
+    // A screenshot for a quote that is already on the site as text replaces that text entry
+    // in place (same id, date, caption, source, speaker); the quoted words move to alt.
+    const norm = (t) => String(t || "").toLowerCase().replace(/[^a-z0-9]+/g, " ").trim();
+    const twin = caption && images.length === 1 && db.find((c) => c.type === "text" && norm(c.caption) === norm(caption));
+    if (twin) {
+      fs.mkdirSync(mediaDir, { recursive: true });
+      const a = images[0];
+      const file = twin.id + extFor[a.contentType];
+      fs.writeFileSync(path.join(mediaDir, file), a.content);
+      twin.alt = String(twin.text || "").replace(/^"|"$/g, "");
+      delete twin.text; delete twin.style;
+      twin.type = "image"; twin.src = `media/${file}`;
+      const wh = size(a.content);
+      if (wh) [twin.width, twin.height] = wh;
+      if (extra.source && !twin.source) twin.source = extra.source;
+      console.log(`Replaced text with screenshot: ${twin.id}`);
+      added++;
+    } else if (images.length) {
       fs.mkdirSync(mediaDir, { recursive: true });
       for (const a of images) {
         const id = uniqueId(`${today}-${slug(caption || a.filename || "image")}`);
