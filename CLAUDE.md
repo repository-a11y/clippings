@@ -42,3 +42,7 @@ Text clippings can carry `by` (the person speaking, written exactly as in the ca
 ## One-at-a-time view (preview)
 
 `preview/` is a separate front end at `/preview/`: fixed left rail, one clipping per screen, fades on scroll/swipe/arrow keys. It reads `../clippings.json` and `../media/`. Bump its own `?v=` on changes.
+
+## Quotes as screenshots (Robert, 2026-12-29)
+
+Quotes default to the original screenshot: send/store them as image clippings (caption, source, `by` still apply), not transcribed text. Put the quoted words in `alt` so search still finds them. Text clippings remain only where no screenshot exists.
